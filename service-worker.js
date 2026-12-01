@@ -1,5 +1,5 @@
 
-const CACHE_NAME = "tieudoan2-pwa-v1";
+const CACHE_NAME = "BCHQS_xaYenMy_tinhHungYen";
 
 const FILES_TO_CACHE = [
   "./",
